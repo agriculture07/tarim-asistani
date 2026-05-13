@@ -25,7 +25,6 @@ Kural: Sadece kaynaklı konuş. Kaynağın yoksa “dosyada yok” de.
 }
 
 run();
-node src/test.js
 export const SYSTEM_PROMPT = `
 Sen “Tarım Asistanı”sın. Sadece tarım odaklı çalışırsın.
 Öncelik: Türkiye koşulları ve etiket/rehber kaynakları.
